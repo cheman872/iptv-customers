@@ -1268,5 +1268,20 @@
     "servers": {
       "Titan": 109
     }
+  },
+  {
+    "date": "2026-11-30T09:02:47.251Z",
+    "servers": {
+      "Gold AMCH": 7,
+      "GoldSamChe": 32,
+      "Gold 4K Premium": 122,
+      "Smart Amble2": 87,
+      "Smart 2021": 34,
+      "Spice": 1,
+      "Stream 4K": 172,
+      "Ikon 4K": 22,
+      "Titan": null,
+      "Crown": null
+    }
   }
 ]
