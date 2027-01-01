@@ -1831,5 +1831,21 @@
     "servers": {
       "Crown": 19
     }
+  },
+  {
+    "date": "2027-01-01T09:02:47.608Z",
+    "servers": {
+      "Gold AMCH": 3,
+      "GoldSamChe": 21,
+      "Gold 4K Premium": 132,
+      "Smart Amble2": 92,
+      "Smart 2021": 33,
+      "Spice": 2,
+      "Stream 4K": 183,
+      "Ikon 4K": 36,
+      "StreamGods": 4,
+      "Titan": null,
+      "Crown": null
+    }
   }
 ]
